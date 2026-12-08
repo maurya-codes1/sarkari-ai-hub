@@ -1,0 +1,24 @@
+// Clean Competitive Question Vault (All legacy questions cleared)
+const COMPETITIVE_REASONING_BANK = [];
+const COMPETITIVE_MATH_BANK = [];
+const UP_POLICE_LAW_SPECIAL_BANK = [];
+const RAILWAY_SCIENCE_TECH_BANK = [];
+const COMPETITIVE_GK_GS_BANK = [];
+
+if (typeof window !== 'undefined') {
+  window.COMPETITIVE_REASONING_BANK = COMPETITIVE_REASONING_BANK;
+  window.COMPETITIVE_MATH_BANK = COMPETITIVE_MATH_BANK;
+  window.UP_POLICE_LAW_SPECIAL_BANK = UP_POLICE_LAW_SPECIAL_BANK;
+  window.RAILWAY_SCIENCE_TECH_BANK = RAILWAY_SCIENCE_TECH_BANK;
+  window.COMPETITIVE_GK_GS_BANK = COMPETITIVE_GK_GS_BANK;
+}
+
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = {
+    COMPETITIVE_REASONING_BANK,
+    COMPETITIVE_MATH_BANK,
+    UP_POLICE_LAW_SPECIAL_BANK,
+    RAILWAY_SCIENCE_TECH_BANK,
+    COMPETITIVE_GK_GS_BANK
+  };
+}

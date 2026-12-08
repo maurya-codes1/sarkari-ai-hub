@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KBE0LMFF58"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-KBE0LMFF58');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Adaptive Practice Engine (8 Modes) — BharatExams Hub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/style.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            saffron: {
+              400: '#fb923c',
+              500: '#f97316',
+              600: '#ea580c',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased">
+  <!-- Top Navigation (Responsive for Mobile & Desktop) -->
+  <header class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 pt-[max(8px,env(safe-area-inset-top,0px))]">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-0 sm:h-16 flex items-center justify-between gap-2">
+      <!-- Brand Logo & Title -->
+      <div class="flex items-center space-x-2 sm:space-x-3 min-w-0 shrink">
+        <a href="/" class="flex items-center space-x-2 min-w-0">
+          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-saffron-500 via-orange-600 to-amber-400 flex items-center justify-center text-white font-black text-base sm:text-xl shadow-lg shrink-0">B</div>
+          <div class="min-w-0">
+            <div class="text-xs sm:text-lg font-black text-white leading-tight truncate"><span data-i18n="brand_title">BharatExams Hub</span> <span class="text-[10px] sm:text-sm">🇮🇳</span></div>
+            <div class="text-[8px] sm:text-[10px] font-bold text-saffron-400 uppercase tracking-wider truncate">Adaptive Practice Console</div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Desktop Nav Items (lg and up) -->
+      <div class="hidden lg:flex items-center space-x-2 shrink-0">
+        <a href="/candidate-analytics.html" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-200 border border-slate-700 transition" data-i18n="nav_analytics">📊 Honest Analytics</a>
+        <a href="/planner.html" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-200 border border-slate-700 transition" data-i18n="nav_planner_leitner">📅 Study Planner</a>
+        <a href="/coverage-matrix.html" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-200 border border-slate-700 transition" data-i18n="nav_matrix">🗺️ Exam Coverage</a>
+        <a href="/" class="px-3 py-1.5 rounded-xl bg-saffron-500 hover:bg-saffron-600 text-xs font-bold text-white shadow-sm transition" data-i18n="nav_home">← Portal Home</a>
+      </div>
+
+      <!-- Mobile & Tablet Action Buttons -->
+      <div class="flex items-center space-x-1.5 shrink-0">
+        <a href="/" class="px-2.5 py-1.5 rounded-xl bg-saffron-500 hover:bg-saffron-600 text-xs font-bold text-white shadow-sm transition flex items-center space-x-1">
+          <span>🏠</span>
+          <span class="text-[11px] font-bold">Home</span>
+        </a>
+        <button type="button" onclick="document.getElementById('mobilePageDrawer').classList.toggle('hidden')" class="p-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition flex items-center justify-center cursor-pointer lg:hidden" aria-label="Toggle Navigation">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide Drawer -->
+    <div id="mobilePageDrawer" class="hidden lg:hidden bg-slate-900 border-t border-slate-800 px-4 py-3 space-y-2 shadow-2xl">
+      <div class="grid grid-cols-2 gap-2 pb-2 border-b border-slate-800 text-xs font-bold">
+        <a href="/" class="p-2.5 rounded-xl bg-slate-800 text-white flex items-center space-x-1.5"><span>🏠</span><span>Portal Home</span></a>
+        <a href="/#tool/quiz" class="p-2.5 rounded-xl bg-blue-700 text-white flex items-center space-x-1.5"><span>🎯</span><span>Live Mock Quiz</span></a>
+      </div>
+      <div class="space-y-1 text-xs font-bold">
+        <a href="/adaptive-practice.html" class="block px-3 py-2 rounded-xl bg-slate-800 text-white">🧠 Adaptive Practice Engine (8 Modes)</a>
+        <a href="/candidate-analytics.html" class="block px-3 py-2 rounded-xl text-slate-200 hover:bg-slate-800 transition">📊 Honest Candidate Analytics</a>
+        <a href="/planner.html" class="block px-3 py-2 rounded-xl text-slate-200 hover:bg-slate-800 transition">📅 Study Planner &amp; Leitner Revision</a>
+        <a href="/coverage-matrix.html" class="block px-3 py-2 rounded-xl text-slate-200 hover:bg-slate-800 transition">🗺️ Nationwide Coverage Matrix</a>
+        <a href="/calendar.html" class="block px-3 py-2 rounded-xl text-slate-200 hover:bg-slate-800 transition">📅 National Exam Calendar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+    <!-- Header Banner -->
+    <div class="bg-gradient-to-r from-slate-900 via-slate-850 to-slate-900 p-6 rounded-3xl border border-slate-800 shadow-xl flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div>
+        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-orange-500/10 border border-orange-500/30 text-orange-400 text-xs font-bold mb-2">
+          <span>🧠 8 Scientific Practice Modes</span>
+          <span>•</span>
+          <span>Explainable Question Selection Metadata</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-black text-white">Adaptive Learning & Practice Console</h1>
+        <p class="text-xs sm:text-sm text-slate-400 mt-1">Calibrated practice driven by your real performance signals, error history, and official blueprints.</p>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="text-right">
+          <div class="text-xs text-slate-400">Candidate Session</div>
+          <div class="text-sm font-bold text-amber-300" id="currentUserId">candidate-demo</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Practice Configuration Bar (Aligned with Live Mock Test Controls) -->
+    <div class="bg-slate-900 p-6 rounded-3xl border border-slate-800 shadow-lg space-y-6">
+      <!-- Target Examination / Board -->
+      <div>
+        <label class="block text-xs font-bold text-slate-400 mb-2 uppercase tracking-wider">🎯 Target Examination / Board (लक्षित परीक्षा / बोर्ड)</label>
+        <select id="examSelect" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-sm font-semibold text-slate-200 focus:outline-none focus:border-saffron-500">
+          <optgroup label="Central & National Competitive Exams (राष्ट्रीय प्रतियोगी परीक्षाएं)">
+            <option value="ssc-cgl">SSC CGL (Combined Graduate Level)</option>
+            <option value="ssc-chsl">SSC CHSL (10+2 Combined Higher Secondary)</option>
+            <option value="ssc-mts">SSC MTS & Havaldar</option>
+            <option value="ssc-gd" selected>SSC GD Constable (CAPFs & Assam Rifles)</option>
+            <option value="ssc-cpo">SSC CPO (Sub-Inspector in Delhi Police & CAPFs)</option>
+            <option value="ssc-je">SSC Junior Engineer (JE)</option>
+            <option value="ssc-steno">SSC Stenographer Grade C & D</option>
+            <option value="rrb-ntpc">RRB NTPC (Non-Technical Popular Categories)</option>
+            <option value="rrb-alp">RRB Assistant Loco Pilot (ALP)</option>
+            <option value="rrb-group-d">RRB Group D (RRC Level-1)</option>
+            <option value="rrb-je">RRB Junior Engineer</option>
+            <option value="upsc-cse">UPSC CSE (Civil Services Prelims GS-1)</option>
+            <option value="upsc-nda">UPSC NDA & NA Examination</option>
+            <option value="upsc-cds">UPSC Combined Defence Services (CDS)</option>
+            <option value="upsc-capf">UPSC CAPF (Assistant Commandant)</option>
+            <option value="ctet-exam">CTET (Central Teacher Eligibility Test)</option>
+            <option value="ugc-net">UGC NET (Assistant Professor & JRF)</option>
+            <option value="nta-neet">NTA NEET UG (Medical Entrance)</option>
+            <option value="nta-jee-main">NTA JEE Main (Engineering Entrance)</option>
+            <option value="clat">CLAT (Common Law Admission Test)</option>
+          </optgroup>
+
+          <optgroup label="State Police & Defense Exams (पुलिस एवं रक्षा भर्ती)">
+            <option value="up-police-constable">UP Police Constable (उत्तर प्रदेश पुलिस)</option>
+            <option value="up-police-si">UP Police Sub-Inspector (SI)</option>
+            <option value="bihar-police-constable">Bihar Police Constable (CSBC)</option>
+            <option value="bihar-si">Bihar Police SI (BPSSC दारोगा)</option>
+            <option value="rajasthan-police">Rajasthan Police Constable</option>
+            <option value="mp-police-constable">MP Police Constable (ESB)</option>
+            <option value="delhi-police-constable">Delhi Police Constable (Executive)</option>
+            <option value="army-agniveer">Indian Army Agniveer (CEE)</option>
+            <option value="iaf-agniveer">Indian Air Force Agniveer Vayu</option>
+            <option value="navy-agniveer">Indian Navy Agniveer (SSR/MR)</option>
+          </optgroup>
+
+          <optgroup label="Banking & Insurance Exams (बैंकिंग एवं बीमा)">
+            <option value="ibps-po-clerk">IBPS PO / Clerk Combined</option>
+            <option value="ibps-po">IBPS Probationary Officer (PO)</option>
+            <option value="ibps-clerk">IBPS Clerk Examination</option>
+            <option value="sbi-po">State Bank of India PO</option>
+            <option value="sbi-clerk">State Bank of India Clerk (Junior Associate)</option>
+            <option value="rbi-grade-b">RBI Grade B Officer</option>
+          </optgroup>
+
+          <optgroup label="State PSC & Civil Services (राज्य लोक सेवा आयोग)">
+            <option value="uppsc-pcs">UPPSC Combined State Civil Services (PCS)</option>
+            <option value="bpsc-cce">BPSC Combined Competitive Examination</option>
+            <option value="mppsc-pre">MPPSC State Service Examination</option>
+            <option value="rpsc-ras">RPSC Rajasthan Administrative Services (RAS)</option>
+            <option value="wbpsc-wbc">West Bengal Civil Services (WBCS)</option>
+            <option value="mpsc-pre">Maharashtra Public Service Commission (MPSC)</option>
+            <option value="tnpsc-group4">TNPSC Group 4 & VAO</option>
+            <option value="appsc-group2">APPSC Group 2 Services</option>
+            <option value="tspsc-group2">Telangana TSPSC Group 2</option>
+            <option value="kpsc-kas">Karnataka Administrative Services (KAS)</option>
+            <option value="gpsc-class12">Gujarat Public Service Commission (GPSC)</option>
+            <option value="hpsc-hcs">Haryana Civil Services (HCS)</option>
+            <option value="jpsc-pre">Jharkhand Combined Civil Services (JPSC)</option>
+          </optgroup>
+
+          <optgroup label="State Teacher Eligibility Tests (शिक्षक पात्रता परीक्षा)">
+            <option value="uptet">UPTET (Uttar Pradesh Teacher Eligibility Test)</option>
+            <option value="reet">REET (Rajasthan Eligibility Examination for Teachers)</option>
+            <option value="stet-bihar">Bihar STET (Secondary Teacher Eligibility Test)</option>
+          </optgroup>
+
+          <optgroup label="School Education Boards (10th Matric & 12th Inter)">
+            <option value="cbse-board">CBSE Board (Central Board of Secondary Education 10th & 12th)</option>
+            <option value="icse-cisce">CISCE (ICSE 10th & ISC 12th)</option>
+            <option value="nios-board">NIOS (National Institute of Open Schooling)</option>
+            <option value="bseb-bihar">BSEB Bihar Board (Matric 10th & Inter 12th)</option>
+            <option value="upmsp-board">UPMSP UP Board (High School 10th & Inter 12th)</option>
+            <option value="rbse-rajasthan">RBSE Rajasthan Board (10th & 12th Ajmer)</option>
+            <option value="mpbse-board">MPBSE MP Board (10th High School & 12th HSSC)</option>
+            <option value="wbbse-wb">West Bengal Board (WBBSE Madhyamik & WBCHSE Higher Secondary)</option>
+            <option value="maharashtra-board">Maharashtra State Board (SSC 10th & HSC 12th)</option>
+            <option value="gseb-gujarat">GSEB Gujarat Board (SSC 10th & HSC 12th)</option>
+            <option value="kseab-karnataka">KSEAB Karnataka Board (SSLC 10th & 2nd PUC 12th)</option>
+            <option value="tndge-tamilnadu">Tamil Nadu State Board (SSLC 10th & HSE +2)</option>
+            <option value="kerala-board">Kerala DHSE & Pareeksha Bhavan (SSLC 10th & DHSE +2)</option>
+            <option value="chse-bse-odisha">Odisha Board (BSE Matric 10th & CHSE +2 Council)</option>
+            <option value="pseb-punjab">Punjab School Education Board (PSEB 10th & 12th)</option>
+            <option value="bseh-haryana">Haryana Board of School Education (BSEH Bhiwani 10th & 12th)</option>
+            <option value="jac-jharkhand">JAC Jharkhand Academic Council (Matric 10th & Inter 12th)</option>
+            <option value="cgbse-chhattisgarh">Chhattisgarh Board (CGBSE Raipur 10th & 12th)</option>
+            <option value="seba-ahsec-assam">Assam Board (SEBA HSLC 10th & AHSEC 12th)</option>
+            <option value="hpbose-himachal">HPBOSE Himachal Pradesh Board (10th & 12th Dharamshala)</option>
+            <option value="jkbose-jk">JKBOSE Jammu & Kashmir Board (Class 10th & 12th)</option>
+            <option value="bseap-andhra">BSEAP & BIEAP Andhra Pradesh (SSC 10th & Intermediate 12th)</option>
+            <option value="bsetg-telangana">BSETG & TSBIE Telangana (SSC 10th & Intermediate 12th)</option>
+            <option value="ubse-uttarakhand">UBSE Uttarakhand Board (High School 10th & Inter 12th Ramnagar)</option>
+            <option value="gbshse-goa">GBSHSE Goa Board (SSC 10th & HSSC 12th)</option>
+            <option value="bsem-manipur">BSEM & COHSEM Manipur (HSLC 10th & HSE 12th)</option>
+            <option value="mbose-meghalaya">MBOSE Meghalaya Board (SSLC 10th & HSSLC 12th)</option>
+            <option value="mbse-mizoram">MBSE Mizoram Board (HSLC 10th & HSSLC 12th)</option>
+            <option value="nbse-nagaland">NBSE Nagaland Board (HSLC 10th & HSSLC 12th)</option>
+            <option value="tbse-tripura">TBSE Tripura Board (Madhyamik 10th & HS 12th)</option>
+          </optgroup>
+        </select>
+
+        <!-- School Board Class / Stage Selector Container (Dynamically toggled for Board Exams) -->
+        <div id="boardClassContainer" class="hidden mt-4 p-4 rounded-2xl bg-slate-950/80 border border-slate-800 space-y-3">
+          <div class="flex items-center justify-between">
+            <label class="block text-xs font-bold text-amber-400 uppercase tracking-wider">
+              🏫 कक्षा एवं संकाय चयन (Select Class & Stream):
+            </label>
+            <span class="text-[11px] text-slate-400 font-medium">10वीं एवं 12वीं का अलग पाठ्यक्रम एवं प्रश्न बैंक</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="classStageButtonGroup">
+            <button type="button" data-stage="Class 10" data-stream="all" class="class-stage-btn active px-3.5 py-2.5 rounded-xl border text-xs font-bold text-left transition bg-amber-500/20 border-amber-500 text-amber-300 cursor-pointer">
+              <div class="font-extrabold text-sm mb-0.5">📘 Class 10th</div>
+              <div class="text-[10px] text-slate-300 font-normal">मैट्रिक / हाई स्कूल (All Subjects)</div>
+            </button>
+            <button type="button" data-stage="Class 12" data-stream="all" class="class-stage-btn px-3.5 py-2.5 rounded-xl border text-xs font-bold text-left transition bg-slate-900 border-slate-800 text-slate-300 hover:border-slate-700 cursor-pointer">
+              <div class="font-extrabold text-sm mb-0.5">📙 12th (All Streams)</div>
+              <div class="text-[10px] text-slate-400 font-normal">इंटरमीडिएट / +2 (सभी संकाय)</div>
+            </button>
+            <button type="button" data-stage="Class 12" data-stream="science" class="class-stage-btn px-3.5 py-2.5 rounded-xl border text-xs font-bold text-left transition bg-slate-900 border-slate-800 text-slate-300 hover:border-slate-700 cursor-pointer">
+              <div class="font-extrabold text-sm mb-0.5">🔬 12th Science</div>
+              <div class="text-[10px] text-slate-400 font-normal">Physics, Chem, Math, Bio</div>
+            </button>
+            <button type="button" data-stage="Class 12" data-stream="arts-commerce" class="class-stage-btn px-3.5 py-2.5 rounded-xl border text-xs font-bold text-left transition bg-slate-900 border-slate-800 text-slate-300 hover:border-slate-700 cursor-pointer">
+              <div class="font-extrabold text-sm mb-0.5">📚 12th Arts / Comm</div>
+              <div class="text-[10px] text-slate-400 font-normal">Arts, Humanities & Commerce</div>
+            </button>
+          </div>
+        </div>
+
+        <!-- School Board Medium Selector Container (Dynamically toggled for Board Exams) -->
+        <div id="boardMediumContainer" class="hidden mt-3 p-4 rounded-2xl bg-slate-950/80 border border-slate-800 space-y-2.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <label class="block text-xs font-bold text-sky-400 uppercase tracking-wider flex items-center space-x-1.5">
+              <span>🌐 परीक्षा माध्यम (Medium of Examination):</span>
+            </label>
+            <span id="langLockBadge" class="hidden px-2.5 py-1 rounded-full text-[10px] font-black bg-rose-500/20 text-rose-300 border border-rose-400/40">
+              🔒 मूल भाषा परीक्षा (Native Language Locked — No Medium Switch)
+            </span>
+            <span id="dualLangBadge" class="hidden px-2.5 py-1 rounded-full text-[10px] font-black bg-emerald-500/20 text-emerald-300 border border-emerald-400/40">
+              ⚡ Dual-Language Active (State + English)
+            </span>
+          </div>
+          <div id="mediumButtonsContainer" class="flex flex-wrap gap-2 pt-1">
+            <!-- Dynamically populated mediums -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Practice Controls: Subject, Difficulty, Timer Mode, Question Count -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+        <div>
+          <label class="block text-xs font-bold text-slate-400 mb-1.5 uppercase tracking-wider">विषय (Subject Mode):</label>
+          <select id="subjectSelect" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs font-bold text-slate-200 focus:ring-2 focus:ring-saffron-500">
+            <option value="all" selected>All Subjects (सभी विषय)</option>
+            <option value="subj-reasoning">General Intelligence & Reasoning (तर्कशक्ति)</option>
+            <option value="subj-general-awareness">General Knowledge & Awareness (सामान्य ज्ञान एवं अध्ययन)</option>
+            <option value="subj-math">Quantitative Aptitude & Mathematics (प्रारंभिक गणित)</option>
+            <option value="subj-hindi">General Hindi (सामान्य हिंदी)</option>
+            <option value="subj-english">General English (सामान्य अंग्रेजी)</option>
+            <option value="subj-science">General Science & Tech (सामान्य विज्ञान)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-400 mb-1.5 uppercase tracking-wider">कठिनाई स्तर (Difficulty):</label>
+          <select id="difficultySelect" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs font-bold text-slate-200 focus:ring-2 focus:ring-saffron-500">
+            <option value="MIXED" selected>Mixed (वास्तविक परीक्षा स्तर)</option>
+            <option value="EASY">Easy (सरल - बेसिक रिवीजन)</option>
+            <option value="MEDIUM">Medium (मध्यम - मानक स्तर)</option>
+            <option value="HARD">Hard (कठिन - एडवांस मेरिट प्रश्न)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-400 mb-1.5 uppercase tracking-wider">टाइमर मोड (Timer Mode):</label>
+          <select id="timerModeSelect" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs font-bold text-slate-200 focus:ring-2 focus:ring-saffron-500">
+            <option value="COUNTDOWN" selected>Countdown (Timed Practice)</option>
+            <option value="STOPWATCH">Stopwatch (समय गिनें)</option>
+            <option value="UNLIMITED">Unlimited (स्वतंत्र अभ्यास)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-400 mb-1.5 uppercase tracking-wider">प्रश्न संख्या (Practice Quantity):</label>
+          <select id="countSelect" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs font-bold text-slate-200 focus:ring-2 focus:ring-saffron-500">
+            <option value="5">5 Questions (Quick Concept Check)</option>
+            <option value="10" selected>10 Questions (Standard Drill)</option>
+            <option value="15">15 Questions (Focused Practice)</option>
+            <option value="20">20 Questions (Intensive Session)</option>
+            <option value="25">25 Questions (Section Benchmark)</option>
+            <option value="30">30 Questions (Practice Set)</option>
+            <option value="50">50 Questions (Comprehensive Practice)</option>
+            <option value="100">100 Questions (Master Marathon)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- 8 Practice Modes Selector -->
+      <div>
+        <label class="block text-xs font-bold text-slate-400 mb-3 uppercase tracking-wider">Select Adaptive Mode (8 Modes Supported)</label>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="modeButtonsGrid">
+          <button type="button" data-mode="MIXED_ADAPTIVE" class="mode-btn active px-3 py-2.5 rounded-xl border text-xs font-bold text-left transition bg-saffron-500/20 border-saffron-500 text-white">
+            <div class="font-extrabold text-sm mb-0.5">⚖️ Mixed Adaptive</div>
+            <div class="text-[10px] text-slate-300 font-normal">40% Weak, 40% New, 20% Retention</div>
+          </button>
+
+          <button type="button" data-mode="WEAK_TOPIC_DRILL" class="mode-btn px-3 py-2.5 rounded-xl border text-xs font-bold text-left transition bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-700">
+            <div class="font-extrabold text-sm mb-0.5">🎯 Weak Topic Drill</div>
+            <div class="text-[10px] text-slate-400 font-normal">Focus exclusively on low-accuracy areas</div>
+          </button>
+
+          <button type="button" data-mode="PYQ_REVISION" class="mode-btn px-3 py-2.5 rounded-xl border text-xs font-bold text-left transition bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-700">
+            <div class="font-extrabold text-sm mb-0.5">📜 Official PYQ Only</div>
+            <div class="text-[10px] text-slate-400 font-normal">Verified authentic past year papers</div>
+          </button>
+
+          <button type="button" data-mode="RARE_RELEVANT" class="mode-btn px-3 py-2.5 rounded-xl border text-xs font-bold text-left transition bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-700">
+            <div class="font-extrabold text-sm mb-0.5">💎 Rare-but-Relevant</div>
+            <div class="text-[10px] text-slate-400 font-normal">High-yield rare syllabus concepts</div>
+          </button>
+
+          <button type="button" data-mode="ERROR_REVISION" class="mode-btn px-3 py-2.5 rounded-xl border text-xs font-bold text-left transition bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-700">
+            <div class="font-extrabold text-sm mb-0.5">🔄 Error Revision</div>
+            <div class="text-[10px] text-slate-400 font-normal">Re-attempt previously missed questions</div>
+          </button>
+
+          <button type="button" data-mode="SPEED_PRACTICE" class="mode-btn px-3 py-2.5 rounded-xl border text-xs font-bold text-left transition bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-700">
+            <div class="font-extrabold text-sm mb-0.5">⚡ Speed Practice</div>
+            <div class="text-[10px] text-slate-400 font-normal">50-second rapid-fire solving challenge</div>
+          </button>
+
+          <button type="button" data-mode="DIFFICULTY_PROGRESSION" class="mode-btn px-3 py-2.5 rounded-xl border text-xs font-bold text-left transition bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-700">
+            <div class="font-extrabold text-sm mb-0.5">📈 Difficulty Progression</div>
+            <div class="text-[10px] text-slate-400 font-normal">30% Easy → 40% Medium → 30% Hard</div>
+          </button>
+
+          <button type="button" data-mode="BLUEPRINT_PRACTICE" class="mode-btn px-3 py-2.5 rounded-xl border text-xs font-bold text-left transition bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-700">
+            <div class="font-extrabold text-sm mb-0.5">📐 Blueprint Practice</div>
+            <div class="text-[10px] text-slate-400 font-normal">Aligned to official section quotas</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Action Buttons Row matching Image 2 -->
+      <div class="pt-2 flex flex-col sm:flex-row items-center gap-3">
+        <button id="startPracticeBtn" class="w-full sm:w-auto bg-gradient-to-r from-rose-600 via-red-600 to-orange-600 hover:from-rose-700 hover:to-orange-700 text-white font-black text-sm px-8 py-3.5 rounded-2xl shadow-xl transition flex items-center justify-center space-x-2 cursor-pointer active:scale-95">
+          <span>🚀 Start Live Adaptive Practice (अभ्यास शुरू करें)</span>
+        </button>
+        <button id="resetControlsBtn" type="button" class="w-full sm:w-auto bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-xs px-6 py-3.5 rounded-2xl shadow-sm transition flex items-center justify-center space-x-2 border border-slate-700 cursor-pointer">
+          <span>🔄 Reset Controls (रीसेट)</span>
+        </button>
+        <a href="/#tool/quiz" class="w-full sm:w-auto bg-slate-950 hover:bg-slate-800 text-amber-400 font-bold text-xs px-6 py-3.5 rounded-2xl shadow-sm transition flex items-center justify-center space-x-2 border border-slate-800 cursor-pointer">
+          <span>📝 Full Mock Test Mode</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Active Question Card Container -->
+    <div id="sessionArea" class="hidden space-y-6">
+      <!-- Session Status Bar -->
+      <div class="bg-slate-900 px-6 py-4 rounded-2xl border border-slate-800 flex items-center justify-between">
+        <div class="flex items-center space-x-4">
+          <span class="text-xs font-bold text-slate-400" id="progressText">Question 1 of 10</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold" id="activeModeBadge">MIXED_ADAPTIVE</span>
+        </div>
+        <div class="flex items-center space-x-6">
+          <div class="flex items-center space-x-2" id="timerBox">
+            <span class="text-xs text-slate-400">⏱️ Time:</span>
+            <span class="text-sm font-mono font-bold text-amber-400" id="timerDisplay">00:00</span>
+          </div>
+          <div class="text-xs text-emerald-400 font-bold" id="sessionScore">Score: 0 / 0</div>
+        </div>
+      </div>
+
+      <!-- Question Box -->
+      <div class="bg-slate-900 p-8 rounded-3xl border border-slate-800 shadow-xl space-y-6">
+        <!-- Provenance & Selection Reason Badge -->
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+          <div class="flex items-center space-x-2">
+            <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold" id="qProvenance">OFFICIAL_PYQ</span>
+            <span class="hidden px-2.5 py-1 rounded-md bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold" id="qStageBadge">Class 10</span>
+            <span class="px-2.5 py-1 rounded-md bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs font-semibold" id="qDifficulty">MEDIUM</span>
+            <span class="px-2.5 py-1 rounded-md bg-purple-500/10 border border-purple-500/30 text-purple-400 text-xs font-semibold" id="qTopic">Topic: General</span>
+          </div>
+          <div class="text-[11px] text-amber-400/90 font-medium italic" id="selectionReasonText">
+            ℹ️ Selected by adaptive learning algorithm
+          </div>
+        </div>
+
+        <!-- Question Text -->
+        <div class="text-lg font-semibold text-white leading-relaxed whitespace-pre-line" id="qQuestionText">
+          Loading question text...
+        </div>
+
+        <!-- Options List -->
+        <div class="space-y-3" id="optionsContainer">
+          <!-- Dynamically populated options -->
+        </div>
+
+        <!-- Feedback & Explanation Box -->
+        <div id="feedbackBox" class="hidden p-4 rounded-2xl border text-sm transition">
+          <!-- Populated on submit -->
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex items-center justify-between pt-4 border-t border-slate-800">
+          <button id="skipBtn" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-300 transition">
+            ⏭️ Skip Question
+          </button>
+
+          <div class="flex items-center space-x-3">
+            <button id="submitAnswerBtn" class="px-6 py-2.5 rounded-xl bg-saffron-500 hover:bg-saffron-600 text-xs font-bold text-white shadow-md transition disabled:opacity-50">
+              Submit Answer
+            </button>
+            <button id="nextQuestionBtn" class="hidden px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-xs font-bold text-white shadow-md transition">
+              Next Question →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Summary Box (Shown when session finishes) -->
+    <div id="summaryArea" class="hidden bg-slate-900 p-8 rounded-3xl border border-slate-800 shadow-xl text-center space-y-6">
+      <div class="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-3xl mx-auto">
+        🎉
+      </div>
+      <div>
+        <h2 class="text-2xl font-black text-white">Adaptive Session Complete!</h2>
+        <p class="text-sm text-slate-400 mt-1">Your responses have been recorded and your candidate profile has been updated in real time.</p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl mx-auto">
+        <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800">
+          <div class="text-xs text-slate-400">Total Questions</div>
+          <div class="text-xl font-black text-white mt-1" id="sumTotal">0</div>
+        </div>
+        <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800">
+          <div class="text-xs text-slate-400">Correct Answers</div>
+          <div class="text-xl font-black text-emerald-400 mt-1" id="sumCorrect">0</div>
+        </div>
+        <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800">
+          <div class="text-xs text-slate-400">Accuracy Rate</div>
+          <div class="text-xl font-black text-amber-400 mt-1" id="sumAccuracy">0%</div>
+        </div>
+        <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800">
+          <div class="text-xs text-slate-400">Avg Time / Q</div>
+          <div class="text-xl font-black text-cyan-400 mt-1" id="sumTime">0s</div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-center space-x-4 pt-4">
+        <button id="restartBtn" class="px-6 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-white transition">
+          🔄 Practice Another Mode
+        </button>
+        <a href="/candidate-analytics.html" class="px-6 py-2.5 rounded-xl bg-saffron-500 hover:bg-saffron-600 text-xs font-bold text-white transition">
+          📊 View Updated Analytics →
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function cleanQuestionText(text) {
+      if (!text || typeof text !== 'string') return '';
+      let cleaned = text.trim();
+      // Strip all leading metadata in brackets
+      while (/^\[[^\]\r\n]+\]\s*/.test(cleaned)) {
+        cleaned = cleaned.replace(/^\[[^\]\r\n]+\]\s*/, '');
+      }
+      // Strip board/exam/class syllabus clauses
+      cleaned = cleaned.replace(/^(?:(?:According to|As per|के अनुसार|पाठ्यक्रम के अनुसार)\s*)+[^,.:\n]{0,80}[,.:\-]\s*/i, '');
+      cleaned = cleaned.replace(/^[A-Z0-9\s\-]+(?:\d{4}-\d{2,4})?\s*(?:ब्लूप्रिंट|blueprint|पाठ्यक्रम|syllabus)\s*(?:के अनुसार|according to)?[^,.:\n]{0,60}[,.:\-]\s*/i, '');
+      // Strip exam/board/class/subject names followed by question numbering or colon:
+      cleaned = cleaned.replace(/^(?:(?:CBSE|ICSE|CISCE|UPMSP|BSEB|RBSE|MPBSE|WBBSE|TNDGE|KSEAB|GSEB|PSEB|NIOS|CGBSE|CHSE|UBSE|SEBA|TSBIE|BIEAP|JKBOSE|DHSE|TBSE|NCERT|Class\s*\d+|कक्षा\s*\d+)\s*)+[\u0900-\u0DFF\w\s\-—]*(?:प्रश्न|प्रश्‍न|Question|Q|Ques|Que)\s*#?\d+\s*[:.\-–—]\s*/i, '');
+      // Strip general board/exam/class labels:
+      cleaned = cleaned.replace(/^[\u0900-\u0DFF\w\s\-—]+(Board|Exam|Class|कक्षा|बोर्ड|प्रैक्टिस|अभ्यास|Science|विज्ञान|Math|गणित|English|Hindi|Chemistry|Physics|Biology)[^:\n]{0,80}:\s*/i, '');
+      // Strip leading question labels & numbering: Question #1:, प्रश्न 15:, Q.12 -, #4590:, Q13:
+      cleaned = cleaned.replace(/^(?:प्रश्न\s*(?:सं\.?|संख्या|क्र\.?)|प्रश्‍न\s*(?:सं\.?|संख्या|क्र\.?)|प्रश्न|प्रश्‍न|Question|Q\.|Ques|Que|Q|ਪ੍ਰਸ਼ਨ\s*(?:ਨੰ\.?)?|ಪ್ರಶ್ನೆ|வினா|ప్రశ్న|প্রশ্ন|ചോദ്യം|سوال\s*(?:نمبر)?)\s*#?\d+\s*[:.\-–—]\s*/i, '');
+      cleaned = cleaned.replace(/^#?\d+\s*[:.\-–—]\s*/, '');
+      cleaned = cleaned.replace(/^\(\d+\)\s*/, '');
+      cleaned = cleaned.replace(/^\d+[\.)]\s+/, '');
+      // Strip trailing provenance/noise in parentheses e.g. (सीबीएसई कक्षा 10 विज्ञान नमूना प्रश्न 15)? or (Question #26)
+      const trailingNoiseRegex = /\s*\([^)]*(?:सीबीएसई|CBSE|कक्षा|Class|बोर्ड|Board|नमूना|Sample|पेपर|Paper|Item|प्रश्न|Question|\#\d+)[^)]*\)\s*(\??)$/i;
+      const match = cleaned.match(trailingNoiseRegex);
+      if (match) {
+        const hasQuestionMark = cleaned.endsWith('?') || (match[1] === '?');
+        cleaned = cleaned.replace(trailingNoiseRegex, hasQuestionMark ? '?' : '').trim();
+      }
+      // Strip inline English tags like \n[English: ...] or [English: ...]
+      cleaned = cleaned.replace(/\s*(?:\\n|\n)?\[(?:English|अंग्रेज़ी|अंग्रेजी):\s*[^\]]+\]/gi, '').trim();
+
+      // Safeguard: Never return empty if original text had meaningful characters
+      if (!cleaned && text.trim()) {
+        return text.trim();
+      }
+      return cleaned.trim() || text.trim();
+    }
+
+    let currentQuestions = [];
+    let currentIndex = 0;
+    let selectedMode = 'MIXED_ADAPTIVE';
+    let currentUserId = 'candidate-demo';
+    let sessionScore = 0;
+    let sessionTimer = null;
+    let secondsSpentInQuestion = 0;
+    let totalSecondsInSession = 0;
+    let remainingCountdownSeconds = 0;
+    let activeTimerMode = 'COUNTDOWN';
+    let selectedOptionValue = null;
+    let selectedOptionIndex = null;
+    let selectedBoardStage = 'Class 10';
+    let selectedBoardStream = 'all';
+
+    const BOARD_KEYS = {
+      'cbse-board': { name: 'CBSE Board', nativeLang: 'Hindi', nativeId: 'hindi' },
+      'icse-cisce': { name: 'CISCE (ICSE/ISC)', nativeLang: 'Hindi', nativeId: 'hindi' },
+      'nios-board': { name: 'NIOS Board', nativeLang: 'Hindi', nativeId: 'hindi' },
+      'bseb-bihar': { name: 'BSEB Bihar Board', nativeLang: 'Maithili / Urdu', nativeId: 'maithili', extra: ['urdu', 'sanskrit'] },
+      'upmsp-board': { name: 'UPMSP UP Board', nativeLang: 'Hindi', nativeId: 'hindi', extra: ['sanskrit'] },
+      'rbse-rajasthan': { name: 'RBSE Rajasthan Board', nativeLang: 'Hindi', nativeId: 'hindi', extra: ['sanskrit'] },
+      'mpbse-board': { name: 'MPBSE MP Board', nativeLang: 'Hindi', nativeId: 'hindi', extra: ['sanskrit'] },
+      'wbbse-wb': { name: 'West Bengal Board', nativeLang: 'Bengali (বাংলা)', nativeId: 'bengali' },
+      'maharashtra-board': { name: 'Maharashtra Board', nativeLang: 'Marathi (मराठी)', nativeId: 'marathi' },
+      'gseb-gujarat': { name: 'GSEB Gujarat Board', nativeLang: 'Gujarati (ગુજરાતી)', nativeId: 'gujarati' },
+      'kseab-karnataka': { name: 'KSEAB Karnataka Board', nativeLang: 'Kannada (ಕನ್ನಡ)', nativeId: 'kannada' },
+      'tndge-tamilnadu': { name: 'Tamil Nadu Board', nativeLang: 'Tamil (தமிழ்)', nativeId: 'tamil' },
+      'kerala-board': { name: 'Kerala Board', nativeLang: 'Malayalam (മലയാളം)', nativeId: 'malayalam' },
+      'chse-bse-odisha': { name: 'Odisha Board', nativeLang: 'Odia (ଓଡ଼ିଆ)', nativeId: 'odia' },
+      'pseb-punjab': { name: 'Punjab Board (PSEB)', nativeLang: 'Punjabi (ਪੰਜਾਬੀ)', nativeId: 'punjabi' },
+      'bseh-haryana': { name: 'Haryana Board (BSEH)', nativeLang: 'Hindi', nativeId: 'hindi', extra: ['sanskrit'] },
+      'jac-jharkhand': { name: 'JAC Jharkhand Board', nativeLang: 'Hindi', nativeId: 'hindi', extra: ['sanskrit'] },
+      'cgbse-chhattisgarh': { name: 'CGBSE Chhattisgarh', nativeLang: 'Hindi', nativeId: 'hindi', extra: ['sanskrit'] },
+      'seba-ahsec-assam': { name: 'Assam Board (SEBA/AHSEC)', nativeLang: 'Assamese (অসমীয়া)', nativeId: 'assamese', extra: ['bodo', 'bengali'] },
+      'hpbose-himachal': { name: 'HPBOSE Himachal', nativeLang: 'Hindi', nativeId: 'hindi', extra: ['sanskrit'] },
+      'jkbose-jk': { name: 'JKBOSE (J&K)', nativeLang: 'Urdu (اردو)', nativeId: 'urdu', extra: ['hindi'] },
+      'bseap-andhra': { name: 'BSEAP Andhra Pradesh', nativeLang: 'Telugu (తెలుగు)', nativeId: 'telugu', extra: ['urdu'] },
+      'bsetg-telangana': { name: 'BSETG Telangana', nativeLang: 'Telugu (తెలుగు)', nativeId: 'telugu', extra: ['urdu'] },
+      'ubse-uttarakhand': { name: 'UBSE Uttarakhand', nativeLang: 'Hindi', nativeId: 'hindi', extra: ['sanskrit'] },
+      'gbshse-goa': { name: 'Goa Board (GBSHSE)', nativeLang: 'Konkani (कोंकणी)', nativeId: 'konkani' },
+      'bsem-manipur': { name: 'Manipur Board', nativeLang: 'Manipuri (মৈতৈলোন্)', nativeId: 'manipuri' },
+      'mbose-meghalaya': { name: 'Meghalaya Board', nativeLang: 'Khasi / Garo', nativeId: 'khasi' },
+      'mbse-mizoram': { name: 'Mizoram Board', nativeLang: 'Mizo', nativeId: 'mizo' },
+      'nbse-nagaland': { name: 'Nagaland Board', nativeLang: 'Tenyidie', nativeId: 'tenyidie' },
+      'tbse-tripura': { name: 'Tripura Board', nativeLang: 'Bengali (বাংলা)', nativeId: 'bengali', extra: ['kokborok'] }
+    };
+
+    function isBoardExamId(examId) {
+      return Boolean(
+        BOARD_KEYS[examId] ||
+        examId.includes('board') || examId.includes('cbse') || examId.includes('bseb') ||
+        examId.includes('upmsp') || examId.includes('icse') || examId.includes('class') ||
+        examId.includes('pseb') || examId.includes('ubse') || examId.includes('mpbse') ||
+        examId.includes('nios') || examId.includes('rbse') || examId.includes('msbshse') ||
+        examId.includes('gseb') || examId.includes('wbbse') || examId.includes('odisha') ||
+        examId.includes('bieap') || examId.includes('kseab') || examId.includes('kerala') ||
+        examId.includes('tamil-nadu') || examId.includes('telangana') || examId.includes('assam') ||
+        examId.includes('jac') || examId.includes('cgbse') || examId.includes('hpbose') ||
+        examId.includes('jkbose') || examId.includes('bseh') || examId.includes('tripura') ||
+        examId.includes('manipur') || examId.includes('meghalaya') || examId.includes('mizoram') ||
+        examId.includes('nagaland') || examId.includes('goa') || examId.includes('bse-')
+      );
+    }
+
+    let selectedPreferredMedium = 'hi';
+
+    const BOARD_MEDIUMS_CONFIG = {
+      'cbse-board': ['en', 'hi'],
+      'nios-board': ['hi', 'en'],
+      'icse-cisce': ['en', 'hi'],
+      'bseb-bihar': ['hi', 'en'],
+      'upmsp-board': ['hi', 'en'],
+      'mpbse-board': ['hi', 'en'],
+      'rbse-rajasthan': ['hi', 'en'],
+      'ubse-uttarakhand': ['hi', 'en'],
+      'cgbse-chhattisgarh': ['hi', 'en'],
+      'jac-jharkhand': ['hi', 'en'],
+      'bseh-haryana': ['hi', 'en'],
+      'hpbose-himachal': ['hi', 'en'],
+      'pseb-punjab': ['pa', 'en', 'hi'],
+      'wbbse-wb': ['bn', 'en', 'hi'],
+      'tbse-tripura': ['bn', 'en'],
+      'chse-bse-odisha': ['or', 'en'],
+      'seba-ahsec-assam': ['as', 'en', 'bn'],
+      'bsetg-telangana': ['te', 'en'],
+      'bseap-andhra': ['te', 'en'],
+      'kseab-karnataka': ['kn', 'en'],
+      'tndge-tamilnadu': ['ta', 'en'],
+      'kerala-board': ['ml', 'en'],
+      'maharashtra-board': ['mr', 'en', 'hi', 'gu'],
+      'gseb-gujarat': ['gu', 'en', 'hi'],
+      'gbshse-goa': ['en', 'mr', 'hi'],
+      'bsem-manipur': ['en', 'mni'],
+      'mbose-meghalaya': ['en'],
+      'mbse-mizoram': ['en'],
+      'nbse-nagaland': ['en'],
+      'jkbose-jk': ['en', 'hi']
+    };
+
+    const MEDIUM_LABELS = {
+      'hi': { label: 'हिन्दी Medium', flag: '🇮🇳' },
+      'en': { label: 'English Medium', flag: '🇬🇧' },
+      'te': { label: 'తెలుగు Medium', flag: '🏛️' },
+      'ta': { label: 'தமிழ் Medium', flag: '🏛️' },
+      'bn': { label: 'বাংলা Medium', flag: '🏛️' },
+      'gu': { label: 'ગુજરાતી Medium', flag: '🏛️' },
+      'mr': { label: 'मराठी Medium', flag: '🏛️' },
+      'pa': { label: 'ਪੰਜਾਬੀ Medium', flag: '🏛️' },
+      'kn': { label: 'ಕನ್ನಡ Medium', flag: '🏛️' },
+      'ml': { label: 'മലയാളം Medium', flag: '🏛️' },
+      'or': { label: 'ଓଡ଼ିଆ Medium', flag: '🏛️' },
+      'as': { label: 'অসমীয়া Medium', flag: '🏛️' },
+      'ur': { label: 'اردو Medium', flag: '🏛️' },
+      'mni': { label: 'মৈতৈলোন্ Medium', flag: '🏛️' }
+    };
+
+    function isLanguageSubject(subjId) {
+      if (!subjId || subjId === 'all') return false;
+      const s = subjId.toLowerCase();
+      return (
+        s.includes('hindi') || s.includes('english') || s.includes('sanskrit') ||
+        s.includes('urdu') || s.includes('telugu') || s.includes('tamil') ||
+        s.includes('punjabi') || s.includes('bengali') || s.includes('gujarati') ||
+        s.includes('marathi') || s.includes('kannada') || s.includes('malayalam') ||
+        s.includes('odia') || s.includes('assamese') || s.includes('maithili') ||
+        s.includes('bodo') || s.includes('khasi') || s.includes('mizo') ||
+        s.includes('tenyidie') || s.includes('manipuri') || s.includes('konkani') ||
+        s.includes('kokborok')
+      );
+    }
+
+    function updateMediumSelector() {
+      const examSelect = document.getElementById('examSelect');
+      const subjectSelect = document.getElementById('subjectSelect');
+      const container = document.getElementById('boardMediumContainer');
+      const langLockBadge = document.getElementById('langLockBadge');
+      const dualLangBadge = document.getElementById('dualLangBadge');
+      const buttonsContainer = document.getElementById('mediumButtonsContainer');
+
+      if (!container || !buttonsContainer) return;
+
+      const examId = examSelect ? examSelect.value : '';
+      const subjectId = subjectSelect ? subjectSelect.value : 'all';
+      const isBoard = isBoardExamId(examId);
+
+      if (!isBoard) {
+        container.classList.add('hidden');
+        return;
+      }
+
+      container.classList.remove('hidden');
+
+      const isLang = isLanguageSubject(subjectId);
+      const mediums = BOARD_MEDIUMS_CONFIG[examId] || ['hi', 'en'];
+
+      // Ensure valid selected medium for current board
+      if (!mediums.includes(selectedPreferredMedium)) {
+        selectedPreferredMedium = mediums[0] || 'hi';
+      }
+
+      if (isLang) {
+        // Native Language Locked
+        if (langLockBadge) langLockBadge.classList.remove('hidden');
+        if (dualLangBadge) dualLangBadge.classList.add('hidden');
+        buttonsContainer.innerHTML = `
+          <div class="px-3.5 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-rose-300 text-xs font-bold flex items-center space-x-2">
+            <span>🔒</span>
+            <span>यह विषय केवल अपनी मूल लिपि / भाषा में ही संचालित होता है (No Medium Switching)</span>
+          </div>
+        `;
+      } else {
+        // STEM / Social Science / Non-Language: Dual-language enabled, allow medium switching
+        if (langLockBadge) langLockBadge.classList.add('hidden');
+        if (dualLangBadge) dualLangBadge.classList.remove('hidden');
+
+        buttonsContainer.innerHTML = mediums.map(m => {
+          const info = MEDIUM_LABELS[m] || { label: m.toUpperCase() + ' Medium', flag: '🌐' };
+          const isActive = (selectedPreferredMedium === m);
+          const activeClasses = isActive
+            ? 'bg-sky-500 text-white border-sky-400 shadow-md font-black ring-2 ring-sky-300/40'
+            : 'bg-slate-900 hover:bg-slate-800 text-slate-300 border-slate-700 font-bold';
+          return `
+            <button type="button" onclick="selectMedium('${m}')" class="px-3.5 py-1.5 rounded-xl text-xs border transition flex items-center space-x-1.5 cursor-pointer ${activeClasses}">
+              <span>${info.flag}</span>
+              <span>${info.label}</span>
+            </button>
+          `;
+        }).join('');
+      }
+    }
+
+    window.selectMedium = function(m) {
+      selectedPreferredMedium = m;
+      updateMediumSelector();
+    };
+
+    function updateSubjectDropdown() {
+      const examSelect = document.getElementById('examSelect');
+      const subjectSelect = document.getElementById('subjectSelect');
+      const boardClassContainer = document.getElementById('boardClassContainer');
+      if (!examSelect || !subjectSelect) return;
+      const examId = examSelect.value;
+      const isBoard = isBoardExamId(examId);
+
+      if (!isBoard) {
+        if (boardClassContainer) boardClassContainer.classList.add('hidden');
+        subjectSelect.innerHTML = `
+          <option value="all" selected>All Subjects (सभी विषय)</option>
+          <option value="subj-reasoning">General Intelligence & Reasoning (तर्कशक्ति)</option>
+          <option value="subj-general-awareness">General Knowledge & Awareness (सामान्य ज्ञान एवं अध्ययन)</option>
+          <option value="subj-math">Quantitative Aptitude & Mathematics (प्रारंभिक गणित)</option>
+          <option value="subj-hindi">General Hindi (सामान्य हिंदी)</option>
+          <option value="subj-english">General English (सामान्य अंग्रेजी)</option>
+          <option value="subj-science">General Science & Tech (सामान्य विज्ञान)</option>
+        `;
+        updateMediumSelector();
+        return;
+      }
+
+      if (boardClassContainer) boardClassContainer.classList.remove('hidden');
+      const bInfo = BOARD_KEYS[examId] || { name: 'Board', nativeLang: 'Regional Language', nativeId: 'regional' };
+      const opts = [];
+
+      if (selectedBoardStage === 'Class 10') {
+        opts.push({ id: 'all', name: `🎯 Class 10th - All Subjects (${bInfo.name})` });
+        opts.push({ id: 'science', name: '⚡ विज्ञान (General Science)' });
+        opts.push({ id: 'math', name: '📐 गणित (Mathematics)' });
+        opts.push({ id: 'social', name: '🌍 सामाजिक विज्ञान (Social Science)' });
+        opts.push({ id: 'english', name: '📖 English Language & Literature' });
+        opts.push({ id: 'hindi', name: '📜 सामान्य हिन्दी (General Hindi)' });
+
+        if (bInfo.nativeId && bInfo.nativeId !== 'hindi') {
+          opts.push({ id: bInfo.nativeId, name: `📜 ${bInfo.nativeLang} (मातृभाषा / क्षेत्रीय भाषा)` });
+        }
+        if (bInfo.extra) {
+          bInfo.extra.forEach(ex => {
+            if (ex !== 'hindi') opts.push({ id: ex, name: `📜 ${ex.toUpperCase()} भाषा` });
+          });
+        }
+      } else {
+        // Class 12
+        if (selectedBoardStream === 'science') {
+          opts.push({ id: 'all', name: `🔬 12th Science - All Subjects (${bInfo.name})` });
+          opts.push({ id: 'physics', name: '⚡ भौतिक विज्ञान (Physics)' });
+          opts.push({ id: 'chemistry', name: '🧪 रसायन विज्ञान (Chemistry)' });
+          opts.push({ id: 'math', name: '📐 गणित (Mathematics)' });
+          opts.push({ id: 'biology', name: '🧬 जीव विज्ञान (Biology)' });
+          opts.push({ id: 'english', name: '📖 English Core' });
+          opts.push({ id: 'cs', name: '💻 Computer Science / IT' });
+        } else if (selectedBoardStream === 'arts-commerce') {
+          opts.push({ id: 'all', name: `📚 12th Arts & Commerce - All Subjects (${bInfo.name})` });
+          opts.push({ id: 'accountancy', name: '📊 लेखाशास्त्र (Accountancy)' });
+          opts.push({ id: 'business', name: '🏢 व्यावसायिक अध्ययन (Business Studies)' });
+          opts.push({ id: 'economics', name: '📈 अर्थशास्त्र (Economics)' });
+          opts.push({ id: 'history', name: '🏛️ इतिहास (History)' });
+          opts.push({ id: 'polity', name: '⚖️ राजनीति विज्ञान (Political Science)' });
+          opts.push({ id: 'geography', name: '🗺️ भूगोल (Geography)' });
+          opts.push({ id: 'sociology', name: '👥 समाजशास्त्र (Sociology)' });
+          opts.push({ id: 'english', name: '📖 English Core' });
+        } else {
+          opts.push({ id: 'all', name: `🎯 12th All Streams (${bInfo.name})` });
+          opts.push({ id: 'physics', name: '⚡ भौतिक विज्ञान (Physics)' });
+          opts.push({ id: 'chemistry', name: '🧪 रसायन विज्ञान (Chemistry)' });
+          opts.push({ id: 'math', name: '📐 गणित (Mathematics)' });
+          opts.push({ id: 'biology', name: '🧬 जीव विज्ञान (Biology)' });
+          opts.push({ id: 'accountancy', name: '📊 लेखाशास्त्र (Accountancy)' });
+          opts.push({ id: 'business', name: '🏢 व्यावसायिक अध्ययन (Business Studies)' });
+          opts.push({ id: 'economics', name: '📈 अर्थशास्त्र (Economics)' });
+          opts.push({ id: 'history', name: '🏛️ इतिहास (History)' });
+          opts.push({ id: 'polity', name: '⚖️ राजनीति विज्ञान (Political Science)' });
+          opts.push({ id: 'geography', name: '🗺️ भूगोल (Geography)' });
+          opts.push({ id: 'english', name: '📖 English Core' });
+        }
+
+        opts.push({ id: 'hindi', name: '📜 सामान्य हिन्दी (General Hindi)' });
+        if (bInfo.nativeId && bInfo.nativeId !== 'hindi') {
+          opts.push({ id: bInfo.nativeId, name: `📜 ${bInfo.nativeLang} (मातृभाषा / क्षेत्रीय भाषा)` });
+        }
+        if (bInfo.extra) {
+          bInfo.extra.forEach(ex => {
+            if (ex !== 'hindi') opts.push({ id: ex, name: `📜 ${ex.toUpperCase()} भाषा` });
+          });
+        }
+      }
+
+      subjectSelect.innerHTML = opts.map(o => `<option value="${o.id}">${o.name}</option>`).join('');
+      updateMediumSelector();
+    }
+
+    // Attach exam selector change event
+    document.getElementById('examSelect').addEventListener('change', updateSubjectDropdown);
+    document.getElementById('subjectSelect').addEventListener('change', updateMediumSelector);
+
+    // Class/Stage button group listener
+    document.querySelectorAll('.class-stage-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.class-stage-btn').forEach(b => {
+          b.classList.remove('active', 'bg-amber-500/20', 'border-amber-500', 'text-amber-300');
+          b.classList.add('bg-slate-900', 'border-slate-800', 'text-slate-300');
+        });
+        btn.classList.add('active', 'bg-amber-500/20', 'border-amber-500', 'text-amber-300');
+        btn.classList.remove('bg-slate-900', 'border-slate-800', 'text-slate-300');
+        selectedBoardStage = btn.getAttribute('data-stage') || 'Class 10';
+        selectedBoardStream = btn.getAttribute('data-stream') || 'all';
+        updateSubjectDropdown();
+      });
+    });
+
+    // Reset Controls Handler
+    document.getElementById('resetControlsBtn').addEventListener('click', () => {
+      document.getElementById('difficultySelect').value = 'MIXED';
+      document.getElementById('timerModeSelect').value = 'COUNTDOWN';
+      document.getElementById('countSelect').value = '10';
+      // Reset mode to Mixed Adaptive
+      document.querySelectorAll('.mode-btn').forEach(b => {
+        b.classList.remove('active', 'bg-saffron-500/20', 'border-saffron-500', 'text-white');
+        b.classList.add('bg-slate-950', 'border-slate-800', 'text-slate-300');
+      });
+      const defBtn = document.querySelector('.mode-btn[data-mode="MIXED_ADAPTIVE"]');
+      if (defBtn) {
+        defBtn.classList.add('active', 'bg-saffron-500/20', 'border-saffron-500', 'text-white');
+        defBtn.classList.remove('bg-slate-950', 'border-slate-800', 'text-slate-300');
+      }
+      selectedMode = 'MIXED_ADAPTIVE';
+
+      // Reset Board Stage to Class 10 default
+      selectedBoardStage = 'Class 10';
+      selectedBoardStream = 'all';
+      document.querySelectorAll('.class-stage-btn').forEach(b => {
+        b.classList.remove('active', 'bg-amber-500/20', 'border-amber-500', 'text-amber-300');
+        b.classList.add('bg-slate-900', 'border-slate-800', 'text-slate-300');
+      });
+      const defStageBtn = document.querySelector('.class-stage-btn[data-stage="Class 10"]');
+      if (defStageBtn) {
+        defStageBtn.classList.add('active', 'bg-amber-500/20', 'border-amber-500', 'text-amber-300');
+        defStageBtn.classList.remove('bg-slate-900', 'border-slate-800', 'text-slate-300');
+      }
+      updateSubjectDropdown();
+    });
+
+    // Mode button selector
+    document.querySelectorAll('.mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.mode-btn').forEach(b => {
+          b.classList.remove('active', 'bg-saffron-500/20', 'border-saffron-500', 'text-white');
+          b.classList.add('bg-slate-950', 'border-slate-800', 'text-slate-300');
+        });
+        btn.classList.add('active', 'bg-saffron-500/20', 'border-saffron-500', 'text-white');
+        btn.classList.remove('bg-slate-950', 'border-slate-800', 'text-slate-300');
+        selectedMode = btn.getAttribute('data-mode');
+      });
+    });
+
+    // Start Practice
+    document.getElementById('startPracticeBtn').addEventListener('click', async () => {
+      const examId = document.getElementById('examSelect').value;
+      const subjectId = document.getElementById('subjectSelect').value;
+      const count = document.getElementById('countSelect').value;
+      activeTimerMode = document.getElementById('timerModeSelect').value;
+      const lang = localStorage.getItem('portal_language') || 'hi';
+      const isBoard = isBoardExamId(examId);
+      const stage = isBoard ? selectedBoardStage : null;
+
+      document.getElementById('startPracticeBtn').disabled = true;
+      document.getElementById('startPracticeBtn').innerText = 'Loading Questions...';
+
+      try {
+        const res = await fetch('/api/v3/adaptive/select', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            userId: currentUserId,
+            examId,
+            practiceMode: selectedMode,
+            questionCount: count,
+            subjectId: subjectId !== 'all' ? subjectId : null,
+            targetLanguage: lang,
+            preferredMedium: selectedPreferredMedium,
+            medium: selectedPreferredMedium,
+            stage: stage
+          })
+        });
+        const data = await res.json();
+
+        if (data.success && data.selection && data.selection.questions.length > 0) {
+          // Strictly ensure only questions with valid options are displayed
+          currentQuestions = data.selection.questions.filter(q => q.options && q.options.length >= 2);
+          if (currentQuestions.length === 0) {
+            alert('No objective questions available matching this practice mode criteria.');
+            return;
+          }
+          currentIndex = 0;
+          sessionScore = 0;
+          totalSecondsInSession = 0;
+          remainingCountdownSeconds = currentQuestions.length * (selectedMode === 'SPEED_PRACTICE' ? 50 : 90);
+
+          document.getElementById('sessionArea').classList.remove('hidden');
+          document.getElementById('summaryArea').classList.add('hidden');
+          document.getElementById('activeModeBadge').innerText = selectedMode.replace(/_/g, ' ');
+
+          loadQuestion(0);
+          startTimer();
+          document.getElementById('sessionArea').scrollIntoView({ behavior: 'smooth' });
+        } else {
+          alert('No questions available matching this practice mode criteria: ' + (data.error || 'Check inventory'));
+        }
+      } catch (err) {
+        alert('Failed to start adaptive session: ' + err.message);
+      } finally {
+        document.getElementById('startPracticeBtn').disabled = false;
+        document.getElementById('startPracticeBtn').innerText = '🚀 Start Live Adaptive Practice (अभ्यास शुरू करें)';
+      }
+    });
+
+    // Initialize subject dropdown on page load
+    updateSubjectDropdown();
+
+    function loadQuestion(index) {
+      if (index >= currentQuestions.length) {
+        finishSession();
+        return;
+      }
+
+      secondsSpentInQuestion = 0;
+      selectedOptionValue = null;
+      selectedOptionIndex = null;
+      const q = currentQuestions[index];
+
+      document.getElementById('progressText').innerText = `Question ${index + 1} of ${currentQuestions.length}`;
+      document.getElementById('sessionScore').innerText = `Score: ${sessionScore} / ${index}`;
+      document.getElementById('qProvenance').innerText = q.provenance || 'PRACTICE';
+
+      const stageBadgeEl = document.getElementById('qStageBadge');
+      if (stageBadgeEl) {
+        if (q.stage) {
+          stageBadgeEl.innerText = q.stage;
+          stageBadgeEl.classList.remove('hidden');
+        } else {
+          stageBadgeEl.classList.add('hidden');
+        }
+      }
+
+      document.getElementById('qDifficulty').innerText = q.difficulty || 'MEDIUM';
+      document.getElementById('qTopic').innerText = `Topic: ${q.topicId || 'General'}`;
+      document.getElementById('selectionReasonText').innerText = `ℹ️ ${q.selectionReason}`;
+      const rawQ = q.questionText || q.question || q.q || q.prompt || q.text || '';
+      document.getElementById('qQuestionText').innerText = cleanQuestionText(rawQ) || rawQ || 'Question prompt';
+
+      const optsContainer = document.getElementById('optionsContainer');
+      optsContainer.innerHTML = '';
+
+      q.options.forEach((opt, idx) => {
+        const cleanOpt = String(opt).replace(/^[A-D][).:\-]\s*/i, '').trim();
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'opt-btn w-full p-4 rounded-2xl border border-slate-800 bg-slate-950 text-left text-sm text-slate-300 hover:border-slate-700 transition flex items-center space-x-3 cursor-pointer';
+        btn.innerHTML = `<span class="w-7 h-7 rounded-lg bg-slate-900 border border-slate-700 flex items-center justify-center font-bold text-xs text-slate-400 shrink-0">${String.fromCharCode(65 + idx)}</span> <span class="flex-1">${cleanOpt}</span>`;
+        btn.onclick = () => {
+          if (btn.disabled) return;
+          document.querySelectorAll('.opt-btn').forEach(b => {
+            b.classList.remove('border-saffron-500', 'bg-saffron-500/10', 'text-white');
+          });
+          btn.classList.add('border-saffron-500', 'bg-saffron-500/10', 'text-white');
+          selectedOptionValue = opt;
+          selectedOptionIndex = idx;
+        };
+        optsContainer.appendChild(btn);
+      });
+
+      document.getElementById('feedbackBox').classList.add('hidden');
+      document.getElementById('submitAnswerBtn').classList.remove('hidden');
+      document.getElementById('nextQuestionBtn').classList.add('hidden');
+      document.getElementById('skipBtn').disabled = false;
+    }
+
+    function startTimer() {
+      if (sessionTimer) clearInterval(sessionTimer);
+      sessionTimer = setInterval(() => {
+        secondsSpentInQuestion++;
+        totalSecondsInSession++;
+
+        if (activeTimerMode === 'COUNTDOWN') {
+          remainingCountdownSeconds--;
+          if (remainingCountdownSeconds <= 0) {
+            remainingCountdownSeconds = 0;
+            clearInterval(sessionTimer);
+            finishSession();
+            return;
+          }
+          const mins = Math.floor(remainingCountdownSeconds / 60).toString().padStart(2, '0');
+          const secs = (remainingCountdownSeconds % 60).toString().padStart(2, '0');
+          document.getElementById('timerDisplay').innerText = `${mins}:${secs}`;
+        } else if (activeTimerMode === 'STOPWATCH') {
+          const mins = Math.floor(totalSecondsInSession / 60).toString().padStart(2, '0');
+          const secs = (totalSecondsInSession % 60).toString().padStart(2, '0');
+          document.getElementById('timerDisplay').innerText = `${mins}:${secs}`;
+        } else {
+          document.getElementById('timerDisplay').innerText = '∞ Unlimited';
+        }
+      }, 1000);
+    }
+
+    // Submit Answer & Immediate Pedagogical Feedback
+    document.getElementById('submitAnswerBtn').addEventListener('click', async () => {
+      if (!selectedOptionValue && selectedOptionIndex === undefined) {
+        alert('Please select an option first, or click Skip.');
+        return;
+      }
+
+      const q = currentQuestions[currentIndex];
+      const examId = document.getElementById('examSelect').value;
+
+      // Determine correct index from q.correctAnswer
+      let correctIdx = 0;
+      if (q.correctAnswer !== undefined && q.correctAnswer !== null) {
+        if (typeof q.correctAnswer === 'number') {
+          correctIdx = q.correctAnswer;
+        } else if (typeof q.correctAnswer === 'string') {
+          const ca = q.correctAnswer.trim().toUpperCase();
+          if (ca.length === 1 && ca >= 'A' && ca <= 'D') {
+            correctIdx = ca.charCodeAt(0) - 65;
+          } else if (!isNaN(parseInt(ca, 10))) {
+            correctIdx = parseInt(ca, 10);
+          } else {
+            // Find option matching string
+            const foundIdx = q.options.findIndex(o => o.toLowerCase().includes(ca.toLowerCase()));
+            if (foundIdx !== -1) correctIdx = foundIdx;
+          }
+        }
+      }
+
+      const isCorrect = (selectedOptionIndex === correctIdx);
+
+      // Lock buttons immediately
+      const optButtons = document.querySelectorAll('.opt-btn');
+      optButtons.forEach((b, bIdx) => {
+        b.disabled = true;
+        b.style.pointerEvents = 'none';
+        if (bIdx === correctIdx) {
+          b.className = 'opt-btn w-full p-4 rounded-2xl border-2 border-emerald-500 bg-emerald-950/70 text-left text-sm text-emerald-200 transition flex items-center space-x-3 font-bold shadow-md';
+        } else if (bIdx === selectedOptionIndex && !isCorrect) {
+          b.className = 'opt-btn w-full p-4 rounded-2xl border-2 border-rose-500 bg-rose-950/70 text-left text-sm text-rose-200 transition flex items-center space-x-3 font-bold shadow-md';
+        } else {
+          b.className = 'opt-btn w-full p-4 rounded-2xl border border-slate-900 bg-slate-950 text-left text-sm text-slate-500 opacity-60 flex items-center space-x-3';
+        }
+      });
+
+      if (isCorrect) sessionScore++;
+
+      try {
+        await fetch('/api/v3/adaptive/attempt', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            userId: currentUserId,
+            questionId: q.questionId,
+            examId,
+            subjectId: q.subjectId,
+            chapterId: q.chapterId,
+            topicId: q.topicId,
+            practiceMode: selectedMode,
+            selectedOption: selectedOptionValue,
+            isCorrect: isCorrect ? 1 : 0,
+            isSkipped: 0,
+            timeSpentSeconds: secondsSpentInQuestion
+          })
+        });
+
+        const correctLetter = String.fromCharCode(65 + correctIdx);
+        const fb = document.getElementById('feedbackBox');
+        if (isCorrect) {
+          fb.className = 'p-5 rounded-2xl border text-sm transition bg-emerald-500/10 border-emerald-500/40 text-emerald-300 space-y-2';
+          fb.innerHTML = `
+            <div class="font-black text-base flex items-center space-x-2 text-emerald-400">
+              <span>✅ Correct Answer! (+1 Mark)</span>
+            </div>
+            <div class="text-xs text-slate-300 leading-relaxed font-normal whitespace-pre-line">${q.explanation || 'Verified canonical answer.'}</div>
+          `;
+        } else {
+          fb.className = 'p-5 rounded-2xl border text-sm transition bg-rose-500/10 border-rose-500/40 text-rose-300 space-y-2';
+          fb.innerHTML = `
+            <div class="font-black text-base flex items-center space-x-2 text-rose-400">
+              <span>❌ Incorrect Response (0 Marks)</span>
+            </div>
+            <div class="text-xs font-bold text-amber-300">Correct Option: [${correctLetter}] ${q.options[correctIdx] || ''}</div>
+            <div class="text-xs text-slate-300 leading-relaxed font-normal mt-1 whitespace-pre-line">${q.explanation || 'Verified canonical answer.'}</div>
+          `;
+        }
+        fb.classList.remove('hidden');
+
+        document.getElementById('submitAnswerBtn').classList.add('hidden');
+        document.getElementById('nextQuestionBtn').classList.remove('hidden');
+        document.getElementById('skipBtn').disabled = true;
+      } catch (e) {
+        console.warn('Attempt record notice:', e.message);
+      }
+    });
+
+    // Skip Question
+    document.getElementById('skipBtn').addEventListener('click', async () => {
+      const q = currentQuestions[currentIndex];
+      const examId = document.getElementById('examSelect').value;
+
+      await fetch('/api/v3/adaptive/attempt', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          userId: currentUserId,
+          questionId: q.questionId,
+          examId,
+          subjectId: q.subjectId,
+          chapterId: q.chapterId,
+          topicId: q.topicId,
+          practiceMode: selectedMode,
+          isCorrect: 0,
+          isSkipped: 1,
+          timeSpentSeconds: secondsSpentInQuestion
+        })
+      });
+
+      currentIndex++;
+      loadQuestion(currentIndex);
+    });
+
+    // Next Question
+    document.getElementById('nextQuestionBtn').addEventListener('click', () => {
+      currentIndex++;
+      loadQuestion(currentIndex);
+    });
+
+    function finishSession() {
+      if (sessionTimer) clearInterval(sessionTimer);
+      document.getElementById('sessionArea').classList.add('hidden');
+      document.getElementById('summaryArea').classList.remove('hidden');
+
+      const total = currentQuestions.length;
+      document.getElementById('sumTotal').innerText = total;
+      document.getElementById('sumCorrect').innerText = sessionScore;
+      document.getElementById('sumAccuracy').innerText = total > 0 ? `${Math.round((sessionScore / total) * 100)}%` : '0%';
+      document.getElementById('sumTime').innerText = total > 0 ? `${Math.round(totalSecondsInSession / total)}s` : '0s';
+    }
+
+    document.getElementById('restartBtn').addEventListener('click', () => {
+      document.getElementById('summaryArea').classList.add('hidden');
+      document.getElementById('startPracticeBtn').scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+  <script src="/js/i18n.js"></script>
+</body>
+</html>

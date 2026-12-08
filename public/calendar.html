@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KBE0LMFF58"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-KBE0LMFF58');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Unified National Exam Calendar — BharatExams Hub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/style.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            saffron: {
+              400: '#fb923c',
+              500: '#f97316',
+              600: '#ea580c',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased">
+  <!-- Top Navigation (Responsive for Mobile & Desktop) -->
+  <header class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 pt-[max(8px,env(safe-area-inset-top,0px))]">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-0 sm:h-16 flex items-center justify-between gap-2">
+      <!-- Brand Logo & Title -->
+      <div class="flex items-center space-x-2 sm:space-x-3 min-w-0 shrink">
+        <a href="/" class="flex items-center space-x-2 min-w-0">
+          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-saffron-500 via-orange-600 to-amber-400 flex items-center justify-center text-white font-black text-base sm:text-xl shadow-lg shrink-0">B</div>
+          <div class="min-w-0">
+            <div class="text-xs sm:text-lg font-black text-white leading-tight truncate"><span data-i18n="brand_title">BharatExams Hub</span> <span class="text-[10px] sm:text-sm">🇮🇳</span></div>
+            <div class="text-[8px] sm:text-[10px] font-bold text-saffron-400 uppercase tracking-wider truncate">National Exam Calendar</div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Desktop Nav Items (lg and up) -->
+      <div class="hidden lg:flex items-center space-x-2 shrink-0">
+        <a href="/adaptive-practice.html" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-200 border border-slate-700 transition">🧠 Adaptive Practice</a>
+        <a href="/candidate-analytics.html" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-200 border border-slate-700 transition" data-i18n="nav_analytics">📊 Honest Analytics</a>
+        <a href="/planner.html" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-200 border border-slate-700 transition" data-i18n="nav_planner_leitner">📅 Study Planner</a>
+        <a href="/coverage-matrix.html" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-200 border border-slate-700 transition" data-i18n="nav_matrix">🗺️ Exam Coverage</a>
+        <a href="/" class="px-3 py-1.5 rounded-xl bg-saffron-500 hover:bg-saffron-600 text-xs font-bold text-white shadow-sm transition" data-i18n="nav_home">← Portal Home</a>
+      </div>
+
+      <!-- Mobile & Tablet Action Buttons -->
+      <div class="flex items-center space-x-1.5 shrink-0">
+        <a href="/" class="px-2.5 py-1.5 rounded-xl bg-saffron-500 hover:bg-saffron-600 text-xs font-bold text-white shadow-sm transition flex items-center space-x-1">
+          <span>🏠</span>
+          <span class="text-[11px] font-bold">Home</span>
+        </a>
+        <button type="button" onclick="document.getElementById('mobilePageDrawer').classList.toggle('hidden')" class="p-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition flex items-center justify-center cursor-pointer lg:hidden" aria-label="Toggle Navigation">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide Drawer -->
+    <div id="mobilePageDrawer" class="hidden lg:hidden bg-slate-900 border-t border-slate-800 px-4 py-3 space-y-2 shadow-2xl">
+      <div class="grid grid-cols-2 gap-2 pb-2 border-b border-slate-800 text-xs font-bold">
+        <a href="/" class="p-2.5 rounded-xl bg-slate-800 text-white flex items-center space-x-1.5"><span>🏠</span><span>Portal Home</span></a>
+        <a href="/#tool/quiz" class="p-2.5 rounded-xl bg-blue-700 text-white flex items-center space-x-1.5"><span>🎯</span><span>Live Mock Quiz</span></a>
+      </div>
+      <div class="space-y-1 text-xs font-bold">
+        <a href="/calendar.html" class="block px-3 py-2 rounded-xl bg-slate-800 text-white">📅 National Exam Calendar</a>
+        <a href="/adaptive-practice.html" class="block px-3 py-2 rounded-xl text-slate-200 hover:bg-slate-800 transition">🧠 Adaptive Practice Engine (8 Modes)</a>
+        <a href="/candidate-analytics.html" class="block px-3 py-2 rounded-xl text-slate-200 hover:bg-slate-800 transition">📊 Honest Candidate Analytics</a>
+        <a href="/planner.html" class="block px-3 py-2 rounded-xl text-slate-200 hover:bg-slate-800 transition">📅 Study Planner &amp; Leitner Revision</a>
+        <a href="/coverage-matrix.html" class="block px-3 py-2 rounded-xl text-slate-200 hover:bg-slate-800 transition">🗺️ Nationwide Coverage Matrix</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+    <div class="bg-gradient-to-r from-slate-900 via-slate-850 to-slate-900 p-6 rounded-3xl border border-slate-800 shadow-xl flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div>
+        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold mb-2">
+          <span>📅 Official Schedules & Deadlines</span>
+          <span>•</span>
+          <span>Zero Fabricated Dates</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-black text-white">Unified National Examination Calendar</h1>
+        <p class="text-xs sm:text-sm text-slate-400 mt-1">Aggregated official schedules across SSC, UPSC, Railways, Banking, State PSCs, Police & School Boards.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="flex flex-wrap items-center gap-2">
+        <select id="filterType" onchange="filterEvents()" class="bg-slate-800 border border-slate-700 text-white rounded-xl px-3 py-2 text-xs font-bold outline-none">
+          <option value="">All Event Types</option>
+          <option value="APPLICATION_START">Application Opens</option>
+          <option value="APPLICATION_END">Application Deadlines</option>
+          <option value="EXAM_DATE">Exam Dates</option>
+          <option value="NOTIFICATION">Notifications</option>
+        </select>
+        <select id="filterStatus" onchange="filterEvents()" class="bg-slate-800 border border-slate-700 text-white rounded-xl px-3 py-2 text-xs font-bold outline-none">
+          <option value="">All Statuses</option>
+          <option value="OFFICIAL">Official Gazette</option>
+          <option value="PROVISIONAL">Tentative / Provisional</option>
+          <option value="ESTIMATED">Estimated</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Calendar Table Container -->
+    <div class="bg-slate-900 rounded-3xl border border-slate-800 overflow-hidden shadow-xl">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-slate-800 bg-slate-850/60 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+              <th class="p-4">Date</th>
+              <th class="p-4">Event Type</th>
+              <th class="p-4">Examination / Post</th>
+              <th class="p-4">Status & Trust</th>
+              <th class="p-4">Official Reference</th>
+              <th class="p-4 text-right">Action</th>
+            </tr>
+          </thead>
+          <tbody id="eventsTableBody" class="divide-y divide-slate-800 text-xs">
+            <tr>
+              <td colspan="6" class="p-8 text-center text-slate-500">Loading verified national exam calendar...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    let allEvents = [];
+
+    async function loadCalendar() {
+      try {
+        const res = await fetch('/api/v1/calendar/events');
+        const json = await res.json();
+        if (json.success) {
+          allEvents = json.events;
+          renderEvents(allEvents);
+        }
+      } catch (e) {
+        console.error('Failed to load calendar:', e);
+      }
+    }
+
+    function renderEvents(events) {
+      const tbody = document.getElementById('eventsTableBody');
+      if (events.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="6" class="p-8 text-center text-slate-500">No events found matching your filters.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = events.map(e => {
+        let badgeColor = 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30';
+        if (e.event_status === 'PROVISIONAL') badgeColor = 'bg-amber-500/20 text-amber-400 border-amber-500/30';
+        else if (e.event_status === 'ESTIMATED') badgeColor = 'bg-cyan-500/20 text-cyan-400 border-cyan-500/30';
+        else if (e.event_status === 'HISTORICAL') badgeColor = 'bg-slate-700 text-slate-300 border-slate-600';
+
+        return `
+          <tr class="hover:bg-slate-850/40 transition">
+            <td class="p-4 font-mono font-bold text-amber-300 whitespace-nowrap">${e.event_date}</td>
+            <td class="p-4 font-bold text-white whitespace-nowrap">${formatEventType(e.event_type)}</td>
+            <td class="p-4 text-slate-200">
+              <div class="font-bold">${e.event_title}</div>
+              <div class="text-[10px] text-slate-500 uppercase">${e.exam_id}</div>
+            </td>
+            <td class="p-4 whitespace-nowrap">
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${badgeColor}">${e.event_status}</span>
+            </td>
+            <td class="p-4 text-[11px] text-slate-400 max-w-xs truncate">${e.notification_ref || 'Official Annual Calendar'}</td>
+            <td class="p-4 text-right whitespace-nowrap">
+              <a href="${e.source_url || '#'}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-[11px] font-bold text-slate-300 border border-slate-700 transition">View Source ↗</a>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function formatEventType(type) {
+      const map = {
+        'NOTIFICATION': '📢 Notification',
+        'APPLICATION_START': '🟢 Reg. Open',
+        'APPLICATION_END': '🔴 Reg. Close',
+        'EXAM_DATE': '📝 Exam Date',
+        'ADMIT_CARD': '🎟️ Admit Card',
+        'ANSWER_KEY': '🔑 Answer Key',
+        'RESULT': '🏆 Result'
+      };
+      return map[type] || type;
+    }
+
+    function filterEvents() {
+      const type = document.getElementById('filterType').value;
+      const status = document.getElementById('filterStatus').value;
+
+      let filtered = allEvents;
+      if (type) filtered = filtered.filter(e => e.event_type === type);
+      if (status) filtered = filtered.filter(e => e.event_status === status);
+
+      renderEvents(filtered);
+    }
+
+    document.addEventListener('DOMContentLoaded', loadCalendar);
+  </script>
+  <script src="/js/i18n.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+// Clean Question Vault (All legacy questions cleared)
+const HIGH_YIELD_HINDI_BANK = [];
+const HIGH_YIELD_MATH_BANK = [];
+const HIGH_YIELD_SCIENCE_BANK = [];
+const HIGH_YIELD_SOCIAL_BANK = [];
+const HIGH_YIELD_ENGLISH_BANK = [];
+const HIGH_YIELD_SANSKRIT_BANK = [];
+
+if (typeof window !== 'undefined') {
+  window.HIGH_YIELD_HINDI_BANK = HIGH_YIELD_HINDI_BANK;
+  window.HIGH_YIELD_MATH_BANK = HIGH_YIELD_MATH_BANK;
+  window.HIGH_YIELD_SCIENCE_BANK = HIGH_YIELD_SCIENCE_BANK;
+  window.HIGH_YIELD_SOCIAL_BANK = HIGH_YIELD_SOCIAL_BANK;
+  window.HIGH_YIELD_ENGLISH_BANK = HIGH_YIELD_ENGLISH_BANK;
+  window.HIGH_YIELD_SANSKRIT_BANK = HIGH_YIELD_SANSKRIT_BANK;
+}
+
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = {
+    HIGH_YIELD_HINDI_BANK,
+    HIGH_YIELD_MATH_BANK,
+    HIGH_YIELD_SCIENCE_BANK,
+    HIGH_YIELD_SOCIAL_BANK,
+    HIGH_YIELD_ENGLISH_BANK,
+    HIGH_YIELD_SANSKRIT_BANK
+  };
+}

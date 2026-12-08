@@ -1,0 +1,739 @@
+/* Modern, Clean, High-Contrast Executive UI System for BharatExams Hub */
+
+:root {
+  --saffron-400: #fb923c;
+  --saffron-500: #f97316;
+  --saffron-600: #ea580c;
+  --navy-950: #020617;
+  --navy-900: #0f172a;
+  --navy-800: #1e3a8a;
+  --navy-700: #1d4ed8;
+  --emerald-500: #10b981;
+  --emerald-600: #059669;
+  --purple-600: #6d28d9;
+  --rose-600: #e11d48;
+  --surface-bg: #f8fafc;
+  --surface-card: #ffffff;
+  --border-subtle: #e2e8f0;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.safe-top-pad {
+  padding-top: max(0.5rem, env(safe-area-inset-top, 0px));
+}
+
+html {
+  box-sizing: border-box;
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-image:
+    radial-gradient(at 0% 0%, rgba(29, 78, 216, 0.04) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(234, 88, 12, 0.04) 0px, transparent 50%);
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Touch & tap optimization for mobile responsiveness */
+button, select, input, a {
+  touch-action: manipulation;
+}
+
+img, video, canvas, svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Offscreen Rendering Speed Optimization (Core Web Vitals INP / FCP) */
+#stateBoardsShowcase,
+#homeAnswerKeySection,
+footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 500px;
+}
+
+/* Breaking News Ticker Animation */
+.ticker-wrap {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.ticker-content {
+  display: inline-block;
+  animation: ticker 42s linear infinite;
+  will-change: transform;
+}
+
+.ticker-content:hover {
+  animation-play-state: paused;
+}
+
+@keyframes ticker {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+/* Clean, Professional Section Surfaces (Replacing harsh neon full-bleed gradients) */
+.theme-resizer,
+.theme-ai,
+.theme-age,
+.theme-directory,
+.theme-notes {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
+}
+
+.theme-resizer {
+  border-top: 4px solid #ea580c;
+}
+
+.theme-ai {
+  border-top: 4px solid #4f46e5;
+}
+
+.theme-age {
+  border-top: 4px solid #059669;
+}
+
+.theme-directory {
+  border-top: 4px solid #1d4ed8;
+}
+
+.theme-notes {
+  border-top: 4px solid #d97706;
+}
+
+/* Header Navigation Bar */
+.glass-nav {
+  background: rgba(15, 23, 42, 0.97);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(51, 65, 85, 0.85);
+}
+
+/* Subtle Card Elevations */
+.glow-saffron {
+  box-shadow: 0 10px 25px -5px rgba(234, 88, 12, 0.2);
+}
+
+.glow-blue {
+  box-shadow: 0 10px 25px -5px rgba(29, 78, 216, 0.2);
+}
+
+.glow-purple {
+  box-shadow: 0 10px 25px -5px rgba(79, 70, 229, 0.2);
+}
+
+.glow-emerald {
+  box-shadow: 0 10px 25px -5px rgba(5, 150, 105, 0.2);
+}
+
+/* Cohesive Executive Buttons */
+.btn-saffron {
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+}
+.btn-saffron:hover {
+  background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
+  box-shadow: 0 6px 16px rgba(234, 88, 12, 0.38);
+  transform: translateY(-1px);
+}
+
+.btn-navy {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(29, 78, 216, 0.28);
+}
+.btn-navy:hover {
+  background: linear-gradient(135deg, #1e40af 0%, #172554 100%);
+  box-shadow: 0 6px 16px rgba(29, 78, 216, 0.38);
+  transform: translateY(-1px);
+}
+
+.btn-purple {
+  background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.28);
+}
+.btn-purple:hover {
+  background: linear-gradient(135deg, #4338ca 0%, #312e81 100%);
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.38);
+  transform: translateY(-1px);
+}
+
+/* Directory Category Cards — Clean White Surface with Crisp Top Accent Bar */
+.card-board,
+.card-central,
+.card-police,
+.card-entrance,
+.card-teaching {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.card-board {
+  border-top: 4px solid #d97706;
+}
+
+.card-central {
+  border-top: 4px solid #1d4ed8;
+}
+
+.card-police {
+  border-top: 4px solid #0f172a;
+}
+
+.card-entrance {
+  border-top: 4px solid #059669;
+}
+
+.card-teaching {
+  border-top: 4px solid #4f46e5;
+}
+
+/* Unified Hero Quick Tool Cards */
+.hero-tool-card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: all 0.18s ease;
+}
+
+.hero-tool-card:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(251, 146, 60, 0.55);
+  transform: translateY(-1px);
+}
+
+.hero-tool-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+/* Modern Slide-Over Mobile Navigation Drawer */
+.mobile-drawer-panel {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 320px;
+  max-width: 86vw;
+  z-index: 99999;
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 20px 0 50px rgba(2, 6, 23, 0.35);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: drawerSlideIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes drawerSlideIn {
+  from {
+    transform: translateX(-100%);
+    opacity: 0.5;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.drawer-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #1e293b;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  text-decoration: none;
+}
+
+.drawer-nav-item:hover,
+.drawer-nav-item:active {
+  background-color: #f1f5f9;
+  color: #1d4ed8;
+}
+
+.drawer-nav-icon {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+html.dark .mobile-drawer-panel {
+  background: #0f172a;
+  color: #f8fafc;
+  border-right: 1px solid #1e293b;
+}
+
+html.dark .drawer-nav-item {
+  color: #e2e8f0;
+}
+
+html.dark .drawer-nav-item:hover,
+html.dark .drawer-nav-item:active {
+  background-color: #1e293b;
+  color: #fb923c;
+}
+
+html.dark .drawer-nav-icon {
+  background-color: #1e293b;
+  border-color: #334155;
+}
+
+/* Touch targets */
+button, a, input, select {
+  min-height: 40px;
+}
+
+/* Custom AdSense placeholder - Clean & Subtle */
+.adsense-slot {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  position: relative;
+  overflow: hidden;
+}
+
+.adsense-slot::before {
+  content: 'Sponsored Educational Partner Slot';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  background: #ffffff;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  border: 1px solid #e2e8f0;
+}
+
+html.dark .adsense-slot {
+  background: #0f172a;
+  border-color: #1e293b;
+}
+
+html.dark .adsense-slot::before {
+  background: #1e293b;
+  color: #94a3b8;
+  border-color: #334155;
+}
+
+/* Native Dialog backdrop */
+dialog::backdrop {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(8px);
+}
+
+dialog {
+  border: none;
+  background: transparent;
+  padding: 0;
+  margin: auto;
+}
+
+/* Chatbot Floating Widget */
+.chatbot-bubble {
+  animation: pulse-ring 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-ring {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(29, 78, 216, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(29, 78, 216, 0);
+  }
+}
+
+/* Exam & Modal Safety: Prevent floating chatbot from covering CBT controls, options, or palette */
+body.in-quiz #floatingChatbotWidget,
+body:has(#quizActiveArena:not(.hidden)) #floatingChatbotWidget,
+body:has(#notesReaderModal) #floatingChatbotWidget,
+body:has(#upiPaymentDialog[open]) #floatingChatbotWidget,
+body:has(#omrGeneratorModal:not(.hidden)) #floatingChatbotWidget {
+  display: none !important;
+  pointer-events: none !important;
+}
+
+@media (max-width: 768px) {
+  #floatingChatbotWidget {
+    bottom: 5rem;
+    right: 0.875rem;
+    z-index: 40;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* =========================================================
+   NIGHT STUDY / DARK MODE STYLES
+   ========================================================= */
+html.dark, body.dark {
+  background-color: #0b0f19;
+  color: #f1f5f9;
+  background-image:
+    radial-gradient(at 0% 0%, rgba(29, 78, 216, 0.06) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(249, 115, 22, 0.04) 0px, transparent 50%);
+}
+
+html.dark .bg-white {
+  background-color: #111827 !important;
+  color: #f1f5f9;
+}
+
+html.dark .bg-slate-50 {
+  background-color: #0f172a !important;
+}
+
+html.dark .bg-slate-100 {
+  background-color: #1e293b !important;
+}
+
+html.dark .bg-slate-200 {
+  background-color: #334155 !important;
+}
+
+html.dark .border-slate-100,
+html.dark .border-slate-200,
+html.dark .border-slate-300 {
+  border-color: #1e293b !important;
+}
+
+html.dark .text-slate-900,
+html.dark .text-slate-800,
+html.dark .text-slate-700 {
+  color: #f1f5f9 !important;
+}
+
+html.dark .text-slate-600,
+html.dark .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #64748b !important;
+}
+
+html.dark .card-board,
+html.dark .card-central,
+html.dark .card-police,
+html.dark .card-entrance,
+html.dark .card-teaching,
+html.dark .theme-resizer,
+html.dark .theme-ai,
+html.dark .theme-age,
+html.dark .theme-directory,
+html.dark .theme-notes {
+  background: #111827 !important;
+  border-color: #1e293b !important;
+}
+
+html.dark .card-board,
+html.dark .theme-notes {
+  border-top: 4px solid #f59e0b !important;
+}
+
+html.dark .card-central,
+html.dark .theme-directory {
+  border-top: 4px solid #3b82f6 !important;
+}
+
+html.dark .card-police {
+  border-top: 4px solid #64748b !important;
+}
+
+html.dark .card-entrance,
+html.dark .theme-age {
+  border-top: 4px solid #10b981 !important;
+}
+
+html.dark .card-teaching,
+html.dark .theme-ai {
+  border-top: 4px solid #6366f1 !important;
+}
+
+html.dark .theme-resizer {
+  border-top: 4px solid #f97316 !important;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+
+/* Speaking pulse animation for Voice Question Reader */
+.speech-pulse {
+  animation: speechPulse 1.2s ease-in-out infinite alternate;
+  background-color: #dc2626 !important;
+  color: #ffffff !important;
+}
+
+@keyframes speechPulse {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.6); }
+  100% { transform: scale(1.08); box-shadow: 0 0 0 10px rgba(220, 38, 38, 0); }
+}
+
+/* Mobile Touch & Instant Tap Optimization */
+.home-exam-card-item,
+.directory-card,
+.star-btn,
+.exam-filter-pill,
+button,
+a[href^="#"] {
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+.home-exam-card-item {
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.home-exam-card-item:active {
+  transform: scale(0.99);
+  opacity: 0.94;
+}
+
+button:active, .btn-saffron:active, a.cursor-pointer:active {
+  transform: scale(0.97);
+}
+
+@media print {
+  header, footer, nav, .chatbot-container, .chatbot-bubble, #pwaInstallBanner,
+  #dpdpConsentBanner, #networkStatusBanner, .adsense-slot, .no-print,
+  button:not(.allow-print), #dailyPollContainer {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+  }
+  .tab-section {
+    display: block !important;
+  }
+  .print-clean {
+    box-shadow: none !important;
+    border: 1px solid #ddd !important;
+  }
+}
+
+/* ========================================================
+   RTL Layout Support (Urdu, Sindhi, Kashmiri UI)
+   ======================================================== */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .space-x-1 > :not([hidden]) ~ :not([hidden]),
+[dir="rtl"] .space-x-1\.5 > :not([hidden]) ~ :not([hidden]),
+[dir="rtl"] .space-x-2 > :not([hidden]) ~ :not([hidden]),
+[dir="rtl"] .space-x-3 > :not([hidden]) ~ :not([hidden]),
+[dir="rtl"] .space-x-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+/* CRITICAL EXAM ISOLATION: Official exam content remains strictly LTR */
+[dir="rtl"] #quizQuestionContainer,
+[dir="rtl"] .exam-paper-container,
+[dir="rtl"] .question-stem,
+[dir="rtl"] .question-options-list,
+[dir="rtl"] #quizExplanationArea,
+[dir="rtl"] pre,
+[dir="rtl"] code,
+[dir="rtl"] .math-tex,
+[dir="rtl"] .cbt-palette-grid {
+  direction: ltr !important;
+  text-align: left !important;
+}
+
+/* Language Selector Select Custom Styling */
+.lang-selector-select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: transparent;
+}
+
+/* Horizontal Smooth Scroll Bar Hidden */
+.no-scrollbar::-webkit-scrollbar,
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar,
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ========================================================
+   UNIFIED EXECUTIVE THEME FOR 31 STATE & NATIONAL BOARDS
+   (Eliminates 15 clashing neon card borders & buttons)
+   ======================================================== */
+#stateBoardsShowcase {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-top: 4px solid #1d4ed8 !important;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04) !important;
+}
+
+#stateBoardsShowcase .grid > div {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-top: 3px solid #1d4ed8 !important;
+  border-radius: 1rem !important;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03) !important;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease !important;
+}
+
+#stateBoardsShowcase .grid > div:hover {
+  transform: translateY(-2px);
+  border-color: #93c5fd !important;
+  border-top-color: #ea580c !important;
+  box-shadow: 0 8px 20px -4px rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Board code badge (top-left of each board card) */
+#stateBoardsShowcase .grid > div > div:first-child > span:first-child {
+  background: #eff6ff !important;
+  color: #1d4ed8 !important;
+  border: 1px solid #bfdbfe !important;
+}
+
+/* Board CTA Button (bottom of each board card) */
+#stateBoardsShowcase .grid > div > button {
+  background: #0f172a !important;
+  color: #ffffff !important;
+  border-radius: 0.75rem !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+  transition: background-color 0.15s ease !important;
+}
+
+#stateBoardsShowcase .grid > div > button:hover {
+  background: #1d4ed8 !important;
+}
+
+/* Dark Mode for 31 State Boards Showcase */
+html.dark #stateBoardsShowcase {
+  background: #0f172a !important;
+  border-color: #1e293b !important;
+  border-top: 4px solid #3b82f6 !important;
+}
+
+html.dark #stateBoardsShowcase .grid > div {
+  background: #111827 !important;
+  border-color: #1e293b !important;
+  border-top: 3px solid #3b82f6 !important;
+}
+
+html.dark #stateBoardsShowcase .grid > div:hover {
+  border-color: #334155 !important;
+  border-top-color: #f97316 !important;
+}
+
+html.dark #stateBoardsShowcase .grid > div > div:first-child > span:first-child {
+  background: rgba(30, 58, 138, 0.4) !important;
+  color: #93c5fd !important;
+  border-color: rgba(59, 130, 246, 0.35) !important;
+}
+
+html.dark #stateBoardsShowcase .grid > div > button {
+  background: #1d4ed8 !important;
+  color: #ffffff !important;
+}
+
+html.dark #stateBoardsShowcase .grid > div > button:hover {
+  background: #2563eb !important;
+}
+
+/* ========================================================
+   UNIFIED EXECUTIVE HEADER FOR ALL INNER TOOL TABS
+   ======================================================== */
+#tab-typing > div:first-child,
+#tab-calendar > div:first-child,
+#tab-cutoff > div:first-child,
+#tab-syllabus > div:first-child,
+#tab-physical > div:first-child,
+#tab-salary > div:first-child,
+#tab-affairs > div:first-child,
+#tab-doccheck > div:first-child,
+#tab-planner > div:first-child,
+#tab-rank > div:first-child,
+#tab-analytics > div:first-child,
+#tab-bookmarks > div:first-child {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
+  border: 1px solid #334155 !important;
+  border-top: 4px solid #ea580c !important;
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.12) !important;
+}
+

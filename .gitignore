@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Backups and raw master DB (deployed via chunked gzip parts)
+backend/backups/
+backup_*/
+frontend_backup_*/
+backend/db/sarkari_core.db
+backend/db/sarkari_core_*.db
+backend/db/*.json
+!backend/db/sarkari_core.db.gz.*
+!backend/db/sarkari_core.sha256
+
+# Logs & Binaries
+*.log
+cloudflared.exe
+bore.log
+cloudflared.log
+
+# Temporary / Scratch
+temp-check.js
+.DS_Store
+Thumbs.db
+*.zip
+SarkariAI-Hub-Production.zip
+*.db-wal
+*.db-shm
+scratch/
+scripts/scratch_*
+backend/generated_pdfs/*.pdf
+!backend/generated_pdfs/sarkariai-ssc-cgl-*.pdf
+.deploy_hook
+__pycache__/
+*.pyc
+test_output_phase5/
